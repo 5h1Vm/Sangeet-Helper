@@ -24,7 +24,7 @@ Downloads audio from YouTube, trims exactly where you need, outputs MP3. Works f
 
 ### Option 2: Git Clone (If you have Git)
 ```bash
-git clone https://github.com/YOUR_USERNAME/Sangeet-Music-Trimmer.git
+git clone https://github.com:5h1Vm/Sangeet-Helper.git
 cd Sangeet-Music-Trimmer
 ```
 
