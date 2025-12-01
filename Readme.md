@@ -1,14 +1,14 @@
-# Sangeet Music Trimmer
+# Sangeet Helper
 
-So my cousin's getting married and somehow I ended up being the "music guy" for the Sangeet.
+Cousin’s wedding coming up, and obviously I got auto-assigned as the “music guy” for the Sangeet.
 
-My mom calls me with a list of songs they want to play. But here's the thing - they don't want full songs. They want pieces. "This part is nice, skip that part, only play the chorus" kind of situation. You know how family functions are.
+My mom sends me a list of songs, but not full tracks—very specific asks: “this line only”, “skip the intro”, “start from this hook”, “cut it before the boring part.” Pure chaos.
 
-I'm like, okay, I'll just download them and use Audacity to trim. Spent like three hours downloading these videos, opening Audacity, finding the exact second, trimming, exporting, repeating. After the fourth song I did what any sleep-deprived person would do - I wrote a script to automate it instead of sleeping.
+First instinct: download everything and trim in Audacity. Three hours later I’m still in the same loop—download video, import, scrub to the right second, trim, export, repeat. After the fourth song, sleep-deprived brain said “enough” and I swapped from manual labour to automation.
 
-Two hours later, I had something that does all the trimming for me. Downloaded the last 17 songs in like 2 minutes. Felt pretty good.
+Wrote a small PowerShell + ffmpeg workflow to handle the whole pipeline: download, cut, convert. Two hours of scripting later, the remaining 17 songs were processed in roughly 2 minutes end-to-end. Way better trade-off than babysitting waveforms at 1 AM.
 
-Then I thought - if I'm this frustrated, someone else probably is too. So here it is.
+If this setup saved my sanity for one Sangeet, chances are someone else stuck with “music duty” can reuse it too.
 
 ## What this does
 
